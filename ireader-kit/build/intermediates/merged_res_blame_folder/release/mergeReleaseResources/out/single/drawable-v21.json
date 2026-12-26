@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable-v21/notification_action_background.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable-v21/notification_action_background.xml"
+    }
+]

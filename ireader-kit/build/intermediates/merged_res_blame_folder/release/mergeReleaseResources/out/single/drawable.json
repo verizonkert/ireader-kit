@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_answer_video.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_answer_video.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/notification_bg_low.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_decline.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_decline.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_answer.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_answer.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/notification_icon_background.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/notification_icon_background.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/notification_bg.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_answer_video_low.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_answer_video_low.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_decline_low.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_decline_low.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/notification_tile_bg.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/notification_tile_bg.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/drawable/ic_call_answer_low.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/drawable/ic_call_answer_low.xml"
+    }
+]

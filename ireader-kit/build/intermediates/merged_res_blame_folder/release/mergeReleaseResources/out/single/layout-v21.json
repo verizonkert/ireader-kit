@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/layout-v21/notification_template_custom_big.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/layout-v21/notification_action.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/layout-v21/notification_action.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/layout-v21/notification_action_tombstone.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "io.github.ireaderkit.ireader-kit-release-11:/layout-v21/notification_template_icon_group.xml",
+        "source": "io.github.ireaderkit.ireader-kit-core-1.15.0-3:/layout-v21/notification_template_icon_group.xml"
+    }
+]

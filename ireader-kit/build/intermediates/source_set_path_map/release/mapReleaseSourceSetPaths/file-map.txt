@@ -1,0 +1,15 @@
+io.github.ireaderkit.ireader-kit-core-runtime-2.2.0-0 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\0b476004ef4019ce1acf4de44f2da4f6\transformed\core-runtime-2.2.0\res
+io.github.ireaderkit.ireader-kit-lifecycle-runtime-2.6.2-1 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\213237d5592bff74087fc7c6f65e21cb\transformed\lifecycle-runtime-2.6.2\res
+io.github.ireaderkit.ireader-kit-tracing-1.2.0-2 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\419612ae30684af491df76db17babcf3\transformed\tracing-1.2.0\res
+io.github.ireaderkit.ireader-kit-core-1.15.0-3 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\5dd0859be27e415e8ec013cf9dd6fed1\transformed\core-1.15.0\res
+io.github.ireaderkit.ireader-kit-startup-runtime-1.2.0-4 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\778626353be34ef954e22f5b9d3dbf0d\transformed\startup-runtime-1.2.0\res
+io.github.ireaderkit.ireader-kit-core-ktx-1.15.0-5 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\95c66628b70aa4586a7f00751a654d1d\transformed\core-ktx-1.15.0\res
+io.github.ireaderkit.ireader-kit-annotation-experimental-1.4.1-6 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\a6fef4ea9d1cdd2715b979452facfcea\transformed\annotation-experimental-1.4.1\res
+io.github.ireaderkit.ireader-kit-profileinstaller-1.3.0-7 C:\Users\ASUS\.gradle\caches\8.14.2\transforms\dccb38e982fec8503245f0155fbdca91\transformed\profileinstaller-1.3.0\res
+io.github.ireaderkit.ireader-kit-pngs-8 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\build\generated\res\pngs\release
+io.github.ireaderkit.ireader-kit-resValues-9 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\build\generated\res\resValues\release
+io.github.ireaderkit.ireader-kit-mergeReleaseResources-10 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+io.github.ireaderkit.ireader-kit-mergeReleaseResources-11 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+io.github.ireaderkit.ireader-kit-release-12 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\build\intermediates\merged_res\release\mergeReleaseResources
+io.github.ireaderkit.ireader-kit-main-13 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\src\main\res
+io.github.ireaderkit.ireader-kit-release-14 C:\Users\ASUS\Documents\ireader-kit\ireader-kit\src\release\res
