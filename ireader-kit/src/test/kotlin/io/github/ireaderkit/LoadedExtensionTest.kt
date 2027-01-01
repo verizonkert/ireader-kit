@@ -1,5 +1,6 @@
 package io.github.ireaderkit
 
+import io.github.ireaderkit.model.CompatibilityConfig
 import io.github.ireaderkit.model.ExtensionEntry
 import io.github.ireaderkit.model.LoadedExtension
 import ireader.core.source.CatalogSource
@@ -106,7 +107,7 @@ class LoadedExtensionTest {
             versionCode = 1L,
             source = FakeCatalogSource(),
         )
-        val ext2 = ext1.copy(packageName = "ireader.uptodate.en", versionCode = 3L)
+        val ext2 = ext1.copy(packageName = "ireader.uptodate.en", versionName = "1.3", versionCode = 3L)
 
         val remote = listOf(
             ExtensionEntry(
@@ -133,5 +134,89 @@ class LoadedExtensionTest {
         assertEquals(1, updates.size)
         assertEquals("ireader.fake.en", updates.first().installed.packageName)
         assertEquals(2, updates.first().remote.code)
+    }
+
+    @Test
+    fun `findUpdatesMultiRepo picks highest compatible version, detects breaking changes and sha256 rebuilds`() {
+        val installed = LoadedExtension(
+            packageName = "ireader.fake.en",
+            name = "FakeSource",
+            lang = "en",
+            id = 42L,
+            versionName = "1.2.0",
+            versionCode = 2L,
+            source = FakeCatalogSource(),
+            sha256 = "aaaa",
+        )
+        val rebuildInstalled = installed.copy(
+            packageName = "ireader.rebuild.en",
+            versionName = "1.0.0",
+            versionCode = 1L,
+            sha256 = "oldhash",
+        )
+
+        val repo1 = listOf(
+            ExtensionEntry(
+                pkg = "ireader.fake.en",
+                apk = "fake-1.3.apk",
+                name = "Fake",
+                id = 42L,
+                lang = "en",
+                code = 3,
+                version = "1.3.0",
+                minAppVersion = 10,
+            ),
+            ExtensionEntry(
+                pkg = "ireader.rebuild.en",
+                apk = "rebuild-1.0.apk",
+                name = "Rebuild",
+                id = 44L,
+                lang = "en",
+                code = 1,
+                version = "1.0.0",
+                sha256 = "newhash",
+            ),
+        )
+        val repo2 = listOf(
+            ExtensionEntry(
+                pkg = "ireader.fake.en",
+                apk = "fake-2.0.apk",
+                name = "Fake",
+                id = 42L,
+                lang = "en",
+                code = 5,
+                version = "2.0.0",
+                minAppVersion = 10,
+                maxAppVersion = 20,
+            ),
+            // Incompatible (minAppVersion = 99) -> should be ignored
+            ExtensionEntry(
+                pkg = "ireader.fake.en",
+                apk = "fake-3.0.apk",
+                name = "Fake",
+                id = 42L,
+                lang = "en",
+                code = 9,
+                version = "3.0.0",
+                minAppVersion = 99,
+            ),
+        )
+
+        val updates = IReaderKit.findUpdatesMultiRepo(
+            repoEntries = mapOf("https://repo1" to repo1, "https://repo2" to repo2),
+            installed = listOf(installed, rebuildInstalled),
+            compatibility = CompatibilityConfig(appVersion = 15),
+        )
+
+        assertEquals(2, updates.size)
+        val fakeUpdate = updates.first { it.installed.packageName == "ireader.fake.en" }
+        assertEquals("https://repo2", fakeUpdate.repoUrl)
+        assertEquals("2.0.0", fakeUpdate.newVersion)
+        assertTrue(fakeUpdate.isBreakingChange)
+        assertFalse(fakeUpdate.isRebuild)
+
+        val rebuildUpdate = updates.first { it.installed.packageName == "ireader.rebuild.en" }
+        assertTrue(rebuildUpdate.isRebuild)
+        assertFalse(rebuildUpdate.isBreakingChange)
     }
 }

@@ -8,6 +8,7 @@ import dalvik.system.DexClassLoader
 import dalvik.system.PathClassLoader
 import io.github.ireaderkit.model.ExtensionEntry
 import io.github.ireaderkit.model.LoadedExtension
+import io.github.ireaderkit.repo.ExtensionRepoClient
 import ireader.core.source.Dependencies
 import ireader.core.source.Source
 import java.io.File
@@ -64,6 +65,7 @@ class ExtensionLoader(
             versionCode = pkgInfo?.longVersionCodeCompat() ?: entry?.code?.toLong() ?: 1L,
             source = source,
             entry = entry,
+            sha256 = runCatching { ExtensionRepoClient.sha256Hex(apkFile) }.getOrNull(),
         )
     }
 

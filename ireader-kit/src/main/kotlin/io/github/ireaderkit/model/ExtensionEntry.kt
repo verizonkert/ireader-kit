@@ -19,6 +19,12 @@ data class ExtensionEntry(
     val nsfw: Boolean = false,
     @SerialName("sourceDir")
     val sourceDir: String = "main",
+    val assetsDir: String = "",
+    val sha256: String? = null,
+    val minAppVersion: Int? = null,
+    val maxAppVersion: Int? = null,
+    val extensionLib: String? = null,
+    val breakingChangeVersion: String? = null,
 ) {
     /**
      * Resolves the download URL for this extension's APK given a repository base URL.

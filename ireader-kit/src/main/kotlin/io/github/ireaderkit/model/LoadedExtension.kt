@@ -26,6 +26,7 @@ data class LoadedExtension(
     val versionCode: Long,
     val source: Source,
     val entry: ExtensionEntry? = null,
+    val sha256: String? = null,
 ) {
     val catalogSource: CatalogSource?
         get() = source as? CatalogSource
