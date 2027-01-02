@@ -64,14 +64,22 @@ dependencies {
 
 publishing {
     publications {
-        register<MavenPublication>("release") {
+        register<MavenPublication>("maven") {
             groupId = "com.github.verizonkert"
             artifactId = "ireader-kit"
-            version = "0.2.0"
+            version = System.getenv("LIB_VERSION")?.takeIf { it.isNotBlank() }
+                ?: providers.gradleProperty("libVersion").orNull
+                ?: "0.2.0"
 
             afterEvaluate {
                 from(components["release"])
             }
+        }
+    }
+    repositories {
+        maven {
+            name = "LocalRepo"
+            url = uri(rootProject.layout.buildDirectory.dir("repo"))
         }
     }
 }
