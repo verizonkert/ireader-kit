@@ -63,11 +63,11 @@
         {
           "name": "ireader-kit-0.2.0.aar",
           "url": "ireader-kit-0.2.0.aar",
-          "size": 119688,
-          "sha512": "c64b4d700bb5ed369e85b8ec62c9dae25cfe0571ee977459fc33193e6a5605aa3342b4149872e27d9852f7a9866847c3f68e6f831fa3ef0efef92415dbda1cbb",
-          "sha256": "7c7df5134a0bc6bc3326a7fea94164020635402453558c1f9beb276b36f81dbe",
-          "sha1": "ec51b465b5241ebba727960934f72a22704460fd",
-          "md5": "30ce86fc62a1e3147d55454a2e6663e1"
+          "size": 119685,
+          "sha512": "8627a4052be5fbdcfd2af9aee093fbaa347e8cedad79361052f08019cdc927ab4ff9b95b10c34880285cdd24db41d17940598c9a5cab5eb3bd7b043f5bca87dd",
+          "sha256": "1403412f8861f1342ef5d04b841508307eb395912fcd380b59f772fc656ad082",
+          "sha1": "1c8cf4a6e3a2c5c2e6a6fb3e70d2572a7a32f651",
+          "md5": "2325f56f1741dfb2f385657c516a351f"
         }
       ]
     },
@@ -169,11 +169,11 @@
         {
           "name": "ireader-kit-0.2.0.aar",
           "url": "ireader-kit-0.2.0.aar",
-          "size": 119688,
-          "sha512": "c64b4d700bb5ed369e85b8ec62c9dae25cfe0571ee977459fc33193e6a5605aa3342b4149872e27d9852f7a9866847c3f68e6f831fa3ef0efef92415dbda1cbb",
-          "sha256": "7c7df5134a0bc6bc3326a7fea94164020635402453558c1f9beb276b36f81dbe",
-          "sha1": "ec51b465b5241ebba727960934f72a22704460fd",
-          "md5": "30ce86fc62a1e3147d55454a2e6663e1"
+          "size": 119685,
+          "sha512": "8627a4052be5fbdcfd2af9aee093fbaa347e8cedad79361052f08019cdc927ab4ff9b95b10c34880285cdd24db41d17940598c9a5cab5eb3bd7b043f5bca87dd",
+          "sha256": "1403412f8861f1342ef5d04b841508307eb395912fcd380b59f772fc656ad082",
+          "sha1": "1c8cf4a6e3a2c5c2e6a6fb3e70d2572a7a32f651",
+          "md5": "2325f56f1741dfb2f385657c516a351f"
         }
       ]
     },
