@@ -1,0 +1,201 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.verizonkert",
+    "module": "ireader-kit",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.ireaderorg",
+          "module": "source-api",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ireader-kit-0.2.0.aar",
+          "url": "ireader-kit-0.2.0.aar",
+          "size": 119688,
+          "sha512": "c64b4d700bb5ed369e85b8ec62c9dae25cfe0571ee977459fc33193e6a5605aa3342b4149872e27d9852f7a9866847c3f68e6f831fa3ef0efef92415dbda1cbb",
+          "sha256": "7c7df5134a0bc6bc3326a7fea94164020635402453558c1f9beb276b36f81dbe",
+          "sha1": "ec51b465b5241ebba727960934f72a22704460fd",
+          "md5": "30ce86fc62a1e3147d55454a2e6663e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-okhttp",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.5.0"
+          }
+        },
+        {
+          "group": "com.fleeksoft.ksoup",
+          "module": "ksoup",
+          "version": {
+            "requires": "0.2.6"
+          }
+        },
+        {
+          "group": "io.github.ireaderorg",
+          "module": "source-api",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ireader-kit-0.2.0.aar",
+          "url": "ireader-kit-0.2.0.aar",
+          "size": 119688,
+          "sha512": "c64b4d700bb5ed369e85b8ec62c9dae25cfe0571ee977459fc33193e6a5605aa3342b4149872e27d9852f7a9866847c3f68e6f831fa3ef0efef92415dbda1cbb",
+          "sha256": "7c7df5134a0bc6bc3326a7fea94164020635402453558c1f9beb276b36f81dbe",
+          "sha1": "ec51b465b5241ebba727960934f72a22704460fd",
+          "md5": "30ce86fc62a1e3147d55454a2e6663e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ireader-kit-0.2.0-sources.jar",
+          "url": "ireader-kit-0.2.0-sources.jar",
+          "size": 18560,
+          "sha512": "a69948dde56ac045430cc295f24fe159e4ab3ed6305ffa32c7207fed6b2d06d70f95805cd5d671587097967b6d460c045be283b48b6690c7e1c79b1af3902522",
+          "sha256": "cb8e81c4bb45d34a5130af5accda5e96463e48e0c7787963d3362d9c36fc47e5",
+          "sha1": "cd0891f3edd131f2383b538debdca6a84767b4a3",
+          "md5": "4eb8d506af86d5ba2f572dfe5bbeab2e"
+        }
+      ]
+    }
+  ]
+}
